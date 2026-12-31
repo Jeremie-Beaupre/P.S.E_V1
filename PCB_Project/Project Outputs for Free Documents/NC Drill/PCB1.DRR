@@ -1,0 +1,25 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: PCB1.PcbDoc   12/31/2026  2:43:14 PM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII Plated RoundHoles File : PCB1-RoundHoles-Plated.TXT
+ASCII Plated SlotHoles File : PCB1-SlotHoles-Plated.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.2mm (8mil)                                              Round             16        PTH        38.80mm (1.53inch)
+T2      0.3mm (12mil)                                             Round             410       PTH        2108.56mm (83.01inch)
+T3      0.6mm (24mil)                                             Slot              4         PTH        34.90mm (1.37inch)
+T4      0.7mm (28mil)                                             Round             7         PTH        68.79mm (2.71inch)
+T5      0.76mm (30mil)                                            Round             5         PTH        20.32mm (0.80inch)
+T6      0.864mm (34mil)                                           Round             25        PTH        365.28mm (14.38inch)
+T7      1.016mm (40mil)                                           Round             12        PTH        394.71mm (15.54inch)
+T8      1.04mm (41mil)                                            Round             38        PTH        116.84mm (4.60inch)
+T9      1.194mm (47mil)                                           Round             2         PTH        5.30mm (0.21inch)
+T10     1.32mm (52mil)                                            Round             4         PTH        23.16mm (0.91inch)
+T11     3.3mm (130mil)                                            Round             3         PTH        152.25mm (5.99inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              526
+
+Total Processing Time (hh:mm:ss) : 00:00:00
